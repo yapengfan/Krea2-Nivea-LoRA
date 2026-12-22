@@ -1,0 +1,22 @@
+Krea2-Nivea-LoRA
+Nivea（妮薇娅）| Character LoRA for Krea 2
+
+Krea 2 is licensed under the Krea 2 Community License Agreement. For more information, visit https://krea.ai/krea-2-licensing.
+
+Base model
+Krea 2 Raw by Krea.ai, Inc.
+The full Krea 2 Community License Agreement accompanies this distribution in LICENSE-KREA.txt.
+
+Modification notice
+We modified the Krea 2 model by fine-tuning Krea 2 Raw with LoRA for the Nivea character. The three files contain adapter weights only. Krea2-Nivea-LoRA is an independent community project. Krea has not produced or endorsed these adapters.
+
+Character and credits
+Original character design by ZipZipPipe. The character design is used here with non-commercial permission. The project does not transfer ownership of the original design.
+Character fine-tuning and release by yapengfan.
+Training software: AI Toolkit by Ostris and contributors.
+
+妮薇娅的原始角色设计由 ZipZipPipe 创作，感谢作者的非商业使用授权。角色设计的权利归原权利人所有。
+本项目对 Krea 2 Raw 进行了角色 LoRA 微调，仅发布独立适配器权重。项目由社区独立制作，未获 Krea 官方背书。
+使用前请阅读并遵守随附的 LICENSE-KREA.txt 和 TERMS.md，保留本署名声明。
+
+https://github.com/yapengfan/Krea2-Nivea-LoRA
